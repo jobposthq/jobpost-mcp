@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.jobpost/jobs",
   "title": "JobPost",
-  "description": "Search live job openings from employers' own careers sites and read full job details.",
-  "version": "1.0.0",
+  "description": "Search 2M+ live jobs across 150+ countries and read full job details, pay and apply links.",
+  "version": "1.0.1",
   "websiteUrl": "https://jobpost.com",
   "remotes": [
     {

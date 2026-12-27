@@ -2,7 +2,7 @@
 
 Search live job openings and read full job details from [JobPost](https://jobpost.com), straight from your AI assistant.
 
-JobPost lists jobs taken directly from employers' own careers sites, with salary ranges where the employer publishes them.
+JobPost indexes 2M+ live jobs from 16,000+ employers across 150+ countries, refreshed daily, with structured pay, location, seniority and workplace data.
 
 - **Endpoint:** `https://jobpost.com/mcp` (Streamable HTTP, no API key)
 - **Registry name:** `com.jobpost/jobs`
@@ -12,7 +12,7 @@ JobPost lists jobs taken directly from employers' own careers sites, with salary
 | Tool | What it does |
 | --- | --- |
 | `search_jobs` | Search open jobs by keywords, location, remote, job type, seniority, posting date, minimum salary or employer. 10 results a page. |
-| `get_job` | Full details for one job: description, pay, location and the link to apply on the employer's site. |
+| `get_job` | Full details for one job: description, pay, location and the apply link. |
 
 ## Connect
 
